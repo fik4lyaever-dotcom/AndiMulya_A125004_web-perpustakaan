@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelola Komentar — Admin LIBRARY READING</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-admin>
+<header class="site-header admin-header">
+<a class="logo" href="dashboard.html">LIBRARY <span>READING</span> <small class="admin-badge">ADMIN</small></a>
+<button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+<nav class="main-nav" id="mainNav">
+<a href="dashboard.html">Dashboard</a>
+<a href="kelola-buku.html">Kelola Buku</a>
+<a href="kelola-pengguna.html">Pengguna</a>
+<a href="kelola-komentar.html">Komentar</a>
+<a href="peminjaman.html">Peminjaman</a>
+<a href="#" id="navLogout">Keluar</a>
+</nav>
+</header>
+
+<main>
+  <section class="page-head reveal visible">
+    <span class="chip">Moderasi</span>
+    <h1>Kelola Komentar</h1>
+  </section>
+  <div id="adminCommentList"></div>
+</main>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/admin.js"></script>
+<script src="../js/fitur.js"></script>
+</body>
+</html>

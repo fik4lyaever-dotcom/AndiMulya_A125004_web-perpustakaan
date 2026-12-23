@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Admin — Admin LIBRARY READING</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<main class="auth-main">
+  <section class="auth-card reveal visible">
+    <span class="chip">Khusus Pengelola</span>
+    <h1>Login Admin</h1>
+    <form id="formAdminLogin" novalidate>
+      <label for="adminEmail">Email Admin</label>
+      <input class="input" type="email" id="adminEmail" placeholder="admin@ruangbaca.id" required>
+      <label for="adminPass">Kata Sandi</label>
+      <input class="input" type="password" id="adminPass" placeholder="••••••••" required>
+      <p class="form-error" id="errAdminLogin"></p>
+      <button class="btn btn-primary full" type="submit">Masuk Dashboard</button>
+    </form>
+    <p class="muted center small">Akun demo admin: <code>admin@ruangbaca.id</code> / <code>admin123</code></p>
+    <p class="muted center small"><a href="../index.html">← Kembali ke website</a></p>
+  </section>
+</main>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/fitur.js"></script>
+</body>
+</html>
